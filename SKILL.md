@@ -1,6 +1,6 @@
 ---
 name: globalni-design
-description: Use FIRST for ANY design task, before writing UI, CSS, a page, app screen, deck, poster, logo, social post, Claude Design canvas or picking colors and fonts. Evaluates the project with a playbook, ranks 10 graphic design styles from the Looka guide (Bauhaus, minimalismus, Art Deco, Pop Art, švýcarský styl, psychedelie, postmodernismus, brutalismus, flat, současný), offers the best 3-5 for the user to pick, then builds with that style's exact tokens, fonts and SVG assets. Replaces the old generic Fushift warm-monochrome look. Triggers: design, UI, web, landing page, styl, vzhled, barvy, font, plakát, prezentace, redesign, "aby to vypadalo".
+description: Use FIRST for ANY design task, before writing UI, CSS, a page, app screen, deck, poster, logo, social post, Claude Design canvas or picking colors and fonts. Evaluates the project with a playbook, ranks 10 graphic design styles from the Looka guide (Bauhaus, minimalismus, Art Deco, Pop Art, švýcarský styl, psychedelie, postmodernismus, brutalismus, flat, současný), offers the best 3-5 for the user to pick, then builds with that style's exact tokens, fonts and SVG assets. Triggers: design, UI, web, landing page, styl, vzhled, barvy, font, plakát, prezentace, redesign, "aby to vypadalo".
 ---
 
 # Globální design: 10 grafických stylů
@@ -8,8 +8,6 @@ description: Use FIRST for ANY design task, before writing UI, CSS, a page, app 
 Knihovna 10 stylů podle článku Looka *Graphic Design Styles: A Visual Guide From Modern to Contemporary*
 (https://looka.com/blog/graphic-design-styles/), doplněná o další zdroje (Cooper Hewitt, NN/g, Webflow…).
 Z 11 stylů článku je vynechaný „Modernismus“ (zastřešuje Bauhaus, švýcarský styl a minimalismus).
-
-**Výchozí generický Fushift styl (teplá monochromní editorial, Instrument Serif) se už NEPOUŽÍVÁ**, pokud o něj uživatel výslovně nepožádá.
 
 ## Soubory (vše relativně k tomuto SKILL.md)
 
