@@ -20,3 +20,7 @@ Pak v Claude Code napiš `/globalni-design`, nebo prostě zadej designový úkol
 - `tools/score.py`: bodovač stylů, `tools/gen_styles.py`: generátor složky `styles/`
 
 Výběr a charakteristiky stylů vycházejí z článku [Looka: Graphic Design Styles](https://looka.com/blog/graphic-design-styles/); další zdroje jsou v jednotlivých `STYLE.md`. Projekt není s Lookou nijak spojený.
+
+## Licence
+
+[MIT](LICENSE)
