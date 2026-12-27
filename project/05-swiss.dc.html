@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Švýcarský styl</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#E30613}a:hover{color:#111}
+</style>
+</helmet>
+<div style="width: 800px; height: 1000px; box-sizing: border-box; padding: 48px; background: #fff; color: #111; font-family: Inter, sans-serif; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 16px; row-gap: 24px; align-content: start; overflow: hidden">
+  <div style="grid-column: span 2; font-size: 13px; font-weight: 500; line-height: 1.4">05<br>1950–1970<br>Basilej, Curych</div>
+  <div style="grid-column: span 4; font-size: 13px; line-height: 1.4">Mezinárodní typografický styl. Josef Müller-Brockmann, Armin Hofmann, Max Miedinger.</div>
+
+  <h1 style="grid-column: span 6; margin: 0; font-size: 96px; line-height: 0.92; font-weight: 800; letter-spacing: -4px">švýcarský<br>styl</h1>
+
+  <div style="grid-column: span 4; position: relative; height: 310px; background: #111; overflow: hidden">
+    <div style="position: absolute; right: -90px; top: -90px; width: 360px; height: 360px; border-radius: 50%; border: 36px solid #fff; box-sizing: border-box"></div>
+    <div style="position: absolute; right: 10px; top: 10px; width: 160px; height: 160px; border-radius: 50%; background: #E30613"></div>
+    <div style="position: absolute; left: 0; bottom: 64px; width: 70%; height: 12px; background: #fff"></div>
+    <div style="position: absolute; left: 24px; bottom: 18px; font-size: 22px; font-weight: 700; color: #fff">musica viva · tonhalle</div>
+  </div>
+  <div style="grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; height: 310px">
+    <div style="font-size: 72px; font-weight: 800; line-height: 1; color: #E30613">12</div>
+    <div style="font-size: 13px; line-height: 1.5">Všechno leží na mřížce. Tento plakát má 6 sloupců a mezeru 16 px; text je zarovnaný vlevo, s volným pravým okrajem.</div>
+  </div>
+
+  <div style="grid-column: span 6; height: 4px; background: #111"></div>
+
+  <div style="grid-column: span 3; display: flex; flex-direction: column; gap: 4px"><div style="font-size: 16px; font-weight: 700">Mřížka</div><div style="font-size: 14px; line-height: 1.45">Přísné sloupce pro text i obraz, pořádek a rytmus.</div></div>
+  <div style="grid-column: span 3; display: flex; flex-direction: column; gap: 4px"><div style="font-size: 16px; font-weight: 700">Grotesk</div><div style="font-size: 14px; line-height: 1.45">Čisté bezpatkové písmo; Helvetica vznikla 1957 právě tady.</div></div>
+  <div style="grid-column: span 3; display: flex; flex-direction: column; gap: 4px"><div style="font-size: 16px; font-weight: 700">Objektivní fotografie</div><div style="font-size: 14px; line-height: 1.45">Fotka místo ilustrace, bez příkras a efektů.</div></div>
+  <div style="grid-column: span 3; display: flex; flex-direction: column; gap: 4px"><div style="font-size: 16px; font-weight: 700">Asymetrie</div><div style="font-size: 14px; line-height: 1.45">Dynamická, ale vyvážená kompozice, hodně bílého místa.</div></div>
+
+  <div style="grid-column: span 3; display: flex; gap: 0; align-self: end; margin-top: 12px">
+    <div style="width: 48px; height: 48px; background: #111"></div>
+    <div style="width: 48px; height: 48px; background: #fff; border: 1px solid #111; box-sizing: border-box"></div>
+    <div style="width: 48px; height: 48px; background: #E30613"></div>
+    <div style="width: 48px; height: 48px; background: #8C8C8C"></div>
+  </div>
+  <div style="grid-column: span 3; align-self: end; font-size: 13px; line-height: 1.45">Příklady: písmo Helvetica, plakát „Beethoven“ (Müller-Brockmann), plakáty švýcarské centrály cestovního ruchu</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":800,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

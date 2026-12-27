@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Bauhaus</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700;900&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1E4B9B}a:hover{color:#111}
+</style>
+</helmet>
+<div style="width: 800px; height: 1000px; box-sizing: border-box; padding: 48px; background: #F1ECE1; color: #111; font-family: Jost, sans-serif; display: flex; flex-direction: column; gap: 24px; overflow: hidden">
+  <div style="display: flex; align-items: flex-end; justify-content: space-between; border-bottom: 6px solid #111; padding-bottom: 16px">
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <div style="font-size: 15px; font-weight: 500">01 / 1919–1933 / výmar, desava, berlín</div>
+      <h1 style="margin: 0; font-size: 92px; line-height: 0.9; font-weight: 900; letter-spacing: -3px">bauhaus</h1>
+    </div>
+    <div style="font-size: 18px; font-weight: 700; text-align: right; line-height: 1.2">form<br>follows<br>function</div>
+  </div>
+
+  <div style="position: relative; height: 360px; background: #fff; border: 6px solid #111; box-sizing: border-box; overflow: hidden">
+    <div style="position: absolute; left: 40px; top: 30px; width: 240px; height: 240px; border-radius: 50%; background: #D7302A"></div>
+    <div style="position: absolute; left: 220px; top: 120px; width: 180px; height: 180px; background: #1E4B9B"></div>
+    <div style="position: absolute; left: 430px; top: 24px; width: 220px; height: 190px; background: #F2B71F; clip-path: polygon(50% 0, 100% 100%, 0 100%)"></div>
+    <div style="position: absolute; left: 664px; top: 0; width: 14px; height: 300px; background: #111"></div>
+    <div style="position: absolute; left: 440px; top: 228px; font-size: 34px; font-weight: 900; line-height: 0.95">ausstel<br>lung</div>
+    <div style="position: absolute; left: 0; top: 300px; width: 100%; height: 48px; background: #111"></div>
+    <div style="position: absolute; left: 24px; top: 309px; font-size: 22px; font-weight: 700; color: #fff">1923 · staatliches bauhaus · weimar</div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px">
+    <div style="display: flex; gap: 14px">
+      <div style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #D7302A"></div>
+      <div><div style="font-size: 18px; font-weight: 700">geometrické tvary</div><div style="font-size: 14px; line-height: 1.45">Kruh, čtverec a trojúhelník jako stavební kameny celé kompozice.</div></div>
+    </div>
+    <div style="display: flex; gap: 14px">
+      <div style="flex: none; width: 28px; height: 28px; background: #1E4B9B"></div>
+      <div><div style="font-size: 18px; font-weight: 700">čisté linie</div><div style="font-size: 14px; line-height: 1.45">Tlusté rovné pruhy dělí plochu, žádný ornament navíc.</div></div>
+    </div>
+    <div style="display: flex; gap: 14px">
+      <div style="flex: none; width: 28px; height: 26px; background: #F2B71F; clip-path: polygon(50% 0, 100% 100%, 0 100%)"></div>
+      <div><div style="font-size: 18px; font-weight: 700">primární barvy</div><div style="font-size: 14px; line-height: 1.45">Omezená paleta: červená, žlutá, modrá, černá pro kontrast.</div></div>
+    </div>
+    <div style="display: flex; gap: 14px">
+      <div style="flex: none; width: 28px; height: 28px; background: #111"></div>
+      <div><div style="font-size: 18px; font-weight: 700">bezpatkové písmo</div><div style="font-size: 14px; line-height: 1.45">Geometrický grotesk, často jen malá písmena (Bayerovo Universal).</div></div>
+    </div>
+  </div>
+
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 24px; border-top: 6px solid #111; padding-top: 16px">
+    <div style="display: flex; gap: 6px">
+      <div style="width: 44px; height: 44px; background: #D7302A"></div>
+      <div style="width: 44px; height: 44px; background: #F2B71F"></div>
+      <div style="width: 44px; height: 44px; background: #1E4B9B"></div>
+      <div style="width: 44px; height: 44px; background: #111"></div>
+      <div style="width: 44px; height: 44px; background: #F1ECE1; border: 2px solid #111; box-sizing: border-box"></div>
+    </div>
+    <div style="font-size: 14px; line-height: 1.45">Příklady: Herbert Bayer – písmo Universal, výstavní plakáty Bauhausu, křeslo Wassily (Marcel Breuer)</div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":800,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+/* Švýcarský styl (International Typographic Style) — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
+:root {
+  --color-white: #FFFFFF;
+  --color-ink: #111111;
+  --color-red: #E30613;
+  --color-grey: #8C8C8C;
+  --font-display: 'Inter', Helvetica Neue, Helvetica, Arial, sans-serif;
+  --font-body: 'Inter', Helvetica, sans-serif;
+  --radius: 0;
+  --border: 4px solid #111111;
+  --shadow: none;
+}

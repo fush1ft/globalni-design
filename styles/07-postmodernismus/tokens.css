@@ -1,0 +1,17 @@
+/* Postmodernismus (Memphis, New Wave) — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Playfair+Display:ital,wght@1,700&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;600&display=swap');
+:root {
+  --color-cream: #FFF6E9;
+  --color-pink: #FF8FB8;
+  --color-cyan: #2EC4D6;
+  --color-yellow: #FFD447;
+  --color-violet: #7B61FF;
+  --color-ink: #111111;
+  --font-display1: 'Rubik Mono One', Arial Black, sans-serif;
+  --font-display2: 'Playfair Display', Bodoni, serif;
+  --font-display3: 'Space Mono', Courier New, monospace;
+  --font-body: 'Work Sans', sans-serif;
+  --radius: 0;
+  --border: 3–4px solid #111111;
+  --shadow: none;
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Psychedelie</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&amp;family=Rubik:wght@400;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#FFD21F}a:hover{color:#FF3D9A}
+</style>
+</helmet>
+<div style="width: 800px; height: 1000px; box-sizing: border-box; padding: 40px; background: #3A0B6B; color: #FFF3D6; font-family: Rubik, sans-serif; display: flex; flex-direction: column; gap: 22px; overflow: hidden">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 15px; font-weight: 600; color: #FFD21F">
+    <div>06 · konec 60. let</div>
+    <div>Haight-Ashbury, San Francisco</div>
+  </div>
+
+  <div style="position: relative; height: 470px; border-radius: 28px; overflow: hidden; background: repeating-radial-gradient(circle at 50% 60%, #FF5A1F 0 22px, #FFD21F 22px 40px, #FF3D9A 40px 62px, #00C2A8 62px 80px, #6B1FD1 80px 102px)">
+    <svg viewBox="0 0 720 470" width="720" height="470" style="position: absolute; inset: 0" role="img" aria-label="Psychedelie, nápis zvlněný po vlně">
+      <path id="wave" d="M20 250 C 140 120, 260 380, 380 230 S 600 110, 700 230" fill="none"></path>
+      <path d="M20 250 C 140 120, 260 380, 380 230 S 600 110, 700 230" fill="none" stroke="#3A0B6B" stroke-width="120" stroke-linecap="round"></path>
+      <text font-family="Shrikhand, serif" font-size="86" fill="#FFD21F" stroke="#FF3D9A" stroke-width="3" paint-order="stroke"><textPath href="#wave" startOffset="50%" text-anchor="middle">Psychedelie</textPath></text>
+    </svg>
+    <div style="position: absolute; left: 24px; bottom: 20px; background: #3A0B6B; color: #FFD21F; border-radius: 999px; padding: 8px 18px; font-family: Shrikhand, serif; font-size: 20px">Fillmore · pátek</div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px">
+    <div><div style="font-family: Shrikhand, serif; font-size: 22px; color: #FF5A1F">Vibrující barvy</div><div style="font-size: 15px; line-height: 1.45">Přesycené doplňkové barvy vedle sebe, až obraz „bliká“.</div></div>
+    <div><div style="font-family: Shrikhand, serif; font-size: 22px; color: #00C2A8">Vířivé vzory</div><div style="font-size: 15px; line-height: 1.45">Spirály, vlny a abstraktní tvary napodobující halucinace.</div></div>
+    <div><div style="font-family: Shrikhand, serif; font-size: 22px; color: #FFD21F">Ruční písmo</div><div style="font-size: 15px; line-height: 1.45">Kreslené, zdeformované litery, které se stávají obrazem.</div></div>
+    <div><div style="font-family: Shrikhand, serif; font-size: 22px; color: #FF3D9A">Surrealismus</div><div style="font-size: 15px; line-height: 1.45">Snové motivy a koláže; výraz je důležitější než čitelnost.</div></div>
+  </div>
+
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 20px">
+    <div style="display: flex; gap: 6px">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background: #FF5A1F"></div>
+      <div style="width: 40px; height: 40px; border-radius: 50%; background: #FFD21F"></div>
+      <div style="width: 40px; height: 40px; border-radius: 50%; background: #FF3D9A"></div>
+      <div style="width: 40px; height: 40px; border-radius: 50%; background: #00C2A8"></div>
+      <div style="width: 40px; height: 40px; border-radius: 50%; background: #6B1FD1; border: 2px solid #FFF3D6; box-sizing: border-box"></div>
+    </div>
+    <div style="font-size: 14px; line-height: 1.45">Příklady: Yellow Submarine (1968), plakáty Victora Moscosa a Wese Wilsona, obal Axis: Bold as Love</div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":800,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

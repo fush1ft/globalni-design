@@ -1,0 +1,15 @@
+/* Pop Art — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:wght@500;800&display=swap');
+:root {
+  --color-yellow: #FFE100;
+  --color-red: #E8202A;
+  --color-magenta: #FF2E88;
+  --color-cyan: #00AEEF;
+  --color-ink: #111111;
+  --color-white: #FFFFFF;
+  --font-display: 'Bangers', Impact, Comic Sans MS, sans-serif;
+  --font-body: 'Archivo', Arial Black, sans-serif;
+  --radius: 0;
+  --border: 4px solid #111111;
+  --shadow: 5px 5px 0 #111111;
+}

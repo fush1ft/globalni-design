@@ -1,0 +1,13 @@
+{"v":3,"createdOnFiles":{"v":1,"at":"2026-12-16T17:00:00Z"},"title":"10 grafických design stylů","launch":{"view":"canvas"},"pages":[],"boards":{
+"Main.dc.html":{"x":0,"y":0,"w":800,"h":1000,"title":"01 Bauhaus"},
+"02-minimalismus.dc.html":{"x":880,"y":0,"w":800,"h":1000,"title":"02 Minimalismus"},
+"03-art-deco.dc.html":{"x":1760,"y":0,"w":800,"h":1000,"title":"03 Art Deco"},
+"04-pop-art.dc.html":{"x":2640,"y":0,"w":800,"h":1000,"title":"04 Pop Art"},
+"05-swiss.dc.html":{"x":3520,"y":0,"w":800,"h":1000,"title":"05 Švýcarský styl"},
+"06-psychedelie.dc.html":{"x":0,"y":1120,"w":800,"h":1000,"title":"06 Psychedelie"},
+"07-postmodernismus.dc.html":{"x":880,"y":1120,"w":800,"h":1000,"title":"07 Postmodernismus"},
+"08-brutalismus.dc.html":{"x":1760,"y":1120,"w":800,"h":1000,"title":"08 Brutalismus"},
+"09-flat.dc.html":{"x":2640,"y":1120,"w":800,"h":1000,"title":"09 Flat design"},
+"10-soucasny.dc.html":{"x":3520,"y":1120,"w":800,"h":1000,"title":"10 Současný design"}
+},"order":["Main.dc.html","02-minimalismus.dc.html","03-art-deco.dc.html","04-pop-art.dc.html","05-swiss.dc.html","06-psychedelie.dc.html","07-postmodernismus.dc.html","08-brutalismus.dc.html","09-flat.dc.html","10-soucasny.dc.html"],
+"notes":{"title":{"x":0,"y":-300,"text":"10 grafických design stylů (podle Looka: Graphic Design Styles)","kind":"title1","maxW":4320}},"designSystems":[]}

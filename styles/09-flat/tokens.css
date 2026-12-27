@@ -1,0 +1,17 @@
+/* Flat design — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,900&display=swap');
+:root {
+  --color-navy: #2D3047;
+  --color-coral: #FF6F59;
+  --color-green: #43AA8B;
+  --color-yellow: #F2C14E;
+  --color-blue: #3A86FF;
+  --color-sky: #8FD3FE;
+  --color-paper: #F7F7F2;
+  --color-white: #FFFFFF;
+  --font-display: 'Nunito Sans', Segoe UI, Roboto, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --radius: 14px;
+  --border: none;
+  --shadow: none;
+}

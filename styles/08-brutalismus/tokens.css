@@ -1,0 +1,16 @@
+/* Brutalismus — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;700&display=swap');
+:root {
+  --color-concrete: #E4E4E0;
+  --color-ink: #111111;
+  --color-white: #FFFFFF;
+  --color-grey: #8A8A86;
+  --color-signal: #FF3B00;
+  --color-acid: #DFFF00;
+  --color-link: #0000EE;
+  --font-display: 'Anton', Impact, Arial Narrow Bold, sans-serif;
+  --font-body: 'IBM Plex Mono', Courier New, ui-monospace, monospace;
+  --radius: 0;
+  --border: 3px solid #111111;
+  --shadow: 10px 10px 0 #111111;
+}

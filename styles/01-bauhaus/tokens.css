@@ -1,0 +1,15 @@
+/* Bauhaus — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700;900&display=swap');
+:root {
+  --color-red: #D7302A;
+  --color-yellow: #F2B71F;
+  --color-blue: #1E4B9B;
+  --color-ink: #111111;
+  --color-paper: #F1ECE1;
+  --color-white: #FFFFFF;
+  --font-display: 'Jost', Futura, Century Gothic, sans-serif;
+  --font-body: 'Jost', Futura, sans-serif;
+  --radius: 0;
+  --border: 6px solid #111111;
+  --shadow: none;
+}

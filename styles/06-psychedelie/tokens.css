@@ -1,0 +1,16 @@
+/* Psychedelie — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Shrikhand&family=Rubik:wght@400;600&display=swap');
+:root {
+  --color-orange: #FF5A1F;
+  --color-yellow: #FFD21F;
+  --color-pink: #FF3D9A;
+  --color-teal: #00C2A8;
+  --color-violet: #6B1FD1;
+  --color-plum: #3A0B6B;
+  --color-cream: #FFF3D6;
+  --font-display: 'Shrikhand', Cooper Black, serif;
+  --font-body: 'Rubik', sans-serif;
+  --radius: 28px;
+  --border: none;
+  --shadow: none;
+}

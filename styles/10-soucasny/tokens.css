@@ -1,0 +1,16 @@
+/* Současný design — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@600&display=swap');
+:root {
+  --color-electric: #2F3BFF;
+  --color-orange: #FF5B2E;
+  --color-lime: #C6F432;
+  --color-lilac: #D7C6FF;
+  --color-ink: #141414;
+  --color-paper: #F2EFE8;
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-hand: 'Caveat', cursive;
+  --font-body: 'Bricolage Grotesque', sans-serif;
+  --radius: 12px;
+  --border: none;
+  --shadow: none;
+}

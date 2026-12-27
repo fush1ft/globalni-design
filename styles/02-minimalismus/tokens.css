@@ -1,0 +1,15 @@
+/* Minimalismus — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap');
+:root {
+  --color-ink: #161616;
+  --color-paper: #F7F6F2;
+  --color-stone: #EFEDE7;
+  --color-line: #D4D2CB;
+  --color-muted: #5E5E59;
+  --color-accent: #C8553D;
+  --font-display: 'Inter Tight', Helvetica Neue, Arial, sans-serif;
+  --font-body: 'Inter Tight', system-ui, sans-serif;
+  --radius: 0;
+  --border: 1px solid #D4D2CB;
+  --shadow: none;
+}

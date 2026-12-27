@@ -1,0 +1,15 @@
+/* Art Deco — design tokens. Fonty: @import níže nebo Fontsource (self-host). */
+@import url('https://fonts.googleapis.com/css2?family=Limelight&family=Poiret+One&family=Josefin+Sans:wght@300;400;600&display=swap');
+:root {
+  --color-onyx: #0F1414;
+  --color-gold: #C9A44C;
+  --color-teal: #1F4A47;
+  --color-burgundy: #6E1F2A;
+  --color-ivory: #EFE6CF;
+  --font-display: 'Limelight', Broadway, Poiret One, serif;
+  --font-accent: 'Poiret One', Josefin Sans, sans-serif;
+  --font-body: 'Josefin Sans', Futura, sans-serif;
+  --radius: 0;
+  --border: 2px solid #C9A44C;
+  --shadow: none;
+}
